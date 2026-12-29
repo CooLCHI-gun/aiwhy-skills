@@ -23,7 +23,7 @@
 <!-- BEGIN GENERATED: featured-zh -->
 ### 本集精選 · 防討好 Anti-Sycophancy
 
-<p align="center"><a href="https://www.youtube.com/@AIWhychannel"><img src="assets/featured-episode.jpg" alt="本集影片縮圖：讚到出事" width="560"></a></p>
+<p align="center"><a href="https://www.youtube.com/@AIWhychannel"><img src="assets/featured-episode.jpg" alt="本集影片縮圖：讚不絕口" width="560"></a></p>
 
 以下為本集精選，作為影片內容的延伸。當用戶詢問「我有沒有錯」時，AI 往往先表示同意，未有提供相反意見，因而減少了用戶在作出決定前接觸反證的機會。本集技能要求 AI 先說明最強反方，然後才作出判斷，並說明哪些證據會改變結論。觀看影片可了解有關機制，安裝技能則可將本集方法應用於日常使用。
 
