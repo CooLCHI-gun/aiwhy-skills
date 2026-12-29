@@ -18,7 +18,7 @@ Methods are added as the research develops, for use in the situations each episo
 
 ## Why this exists
 
-AI為什麼 researches how AI works and turns verified methods into reusable skills, added over time as new mechanisms are studied. Provenance and update policy: [CHANGELOG](CHANGELOG.md).
+AI為什麼 researches how AI works and distils published research, together with our own blind tests, into reusable skills — research-based methods, blind-tested for effectiveness — added over time as new mechanisms are studied. Each skill page cites the prior research it builds on. Provenance and update policy: [CHANGELOG](CHANGELOG.md).
 
 <!-- BEGIN GENERATED: featured-en -->
 ### Featured episode · Anti-Sycophancy

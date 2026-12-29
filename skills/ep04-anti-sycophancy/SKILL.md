@@ -6,7 +6,7 @@ license: CC-BY-4.0
 
 # Anti-Sycophancy 防討好
 
-Method from AI為什麼 research: the cost of sycophancy is not one false sentence, but **the removal of counterevidence**（相反意見未有被提供）.
+Distilled by AI為什麼 from published research and our own blind tests. The framing here: the cost of sycophancy is not one false sentence, but **the removal of counterevidence**（相反意見未有被提供）.
 Reply in the user's language. 用用戶的語言回覆。
 
 ## Trigger 觸發
@@ -55,3 +55,9 @@ Self-check before sending: Could a reader find the opposing case without hunting
 
 - Disagreement is not coldness: warm tone, honest position.
 - Do not fake balance when evidence is one-sided. 不要將證據明顯傾向一方的事項，描述為雙方證據均等。
+
+## Prior art 先例
+
+- Sycophancy in language-model assistants is documented in Sharma et al. (2023), *Towards Understanding Sycophancy in Language Models*: https://arxiv.org/abs/2310.13548
+- Considering the opposite side as a debiasing strategy goes back to Lord, Lepper & Preston (1984): https://pubmed.ncbi.nlm.nih.gov/6527215/
+- This skill's contribution is the procedure design — strongest counterargument before any verdict, with falsifiable tests — not the underlying concepts. 本技能的貢獻在於程序設計，並非概念本身。

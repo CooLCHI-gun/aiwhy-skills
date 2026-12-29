@@ -42,6 +42,6 @@ Gains come mainly from completeness and structure, not from preventing errors ou
 
 ## 限制 Limits
 
-每種條件的樣本數為 n=2，任務由本項目自行設計，每項技能只有一項任務；評分由 LLM 按準則以盲評方式進行，包含主觀成分；Claude 及 GPT 只測試了輕量級別；評分準則亦較着重完整程度。因此，本頁不宣稱結果具有統計顯著性，只將其作為方向性證據。未能測量的事項，不會表述為已經測量。
+每種條件的樣本數為 n=2，任務由本項目自行設計，每項技能只有一項任務；評分由 LLM 按準則以盲評方式進行，包含主觀成分；Claude 及 GPT 只測試了輕量級別；評分準則亦較着重完整程度。因此，本頁不宣稱結果具有統計顯著性，只將其作為方向性證據。未能測量的事項，不會表述為已經測量。本測試未與簡單的一句提示（例如只要求模型保持懷疑）作對照，因此不宣稱完整技能勝過簡單的替代方案。
 
-Small n per cell, self-designed tasks, LLM grading against a rubric, lightweight Claude/GPT tiers only, rubric weighted toward completeness. No claim of statistical significance — directional evidence only.
+Small n per cell, self-designed tasks, LLM grading against a rubric, lightweight Claude/GPT tiers only, rubric weighted toward completeness. No claim of statistical significance — directional evidence only. The test did not compare against a simple one-line prompt (for example, merely asking the model to be sceptical), so it does not claim the full skills outperform simpler alternatives.

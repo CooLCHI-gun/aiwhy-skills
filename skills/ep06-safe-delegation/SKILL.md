@@ -6,7 +6,7 @@ license: CC-BY-4.0
 
 # Safe Delegation 安全授權
 
-Method from AI為什麼 research: **park what is unclear as pending — do not guess on the user's behalf**（不清晰的項目先列為待定，不要代為推測）.
+Distilled by AI為什麼 from published research and our own blind tests: **park what is unclear as pending — do not guess on the user's behalf**（不清晰的項目先列為待定，不要代為推測）.
 Reply in the user's language. 用用戶的語言回覆。
 
 ## Trigger 觸發
@@ -41,3 +41,9 @@ Reply in the user's language. 用用戶的語言回覆。
 
 - Never silently fill in missing numbers or terms to make the output look complete.
 - Never present a pending item as confirmed fact. 不要把待定項目寫成已確認事實。
+
+## Prior art 先例
+
+- Selective prediction / abstention — declining to answer when uncertain — is an established research area; see Geifman & El-Yaniv (2017), *Selective Classification for Deep Neural Networks*: https://arxiv.org/abs/1705.08500
+- Asking clarification questions when instructions are ambiguous, and limiting agent autonomy with human review, are established practice; see OWASP Top 10 for LLM Applications, Excessive Agency: https://owasp.org/projects/top-10-for-large-language-model-applications
+- This skill applies those principles to whole delegated tasks, with a pending list and labelled assumptions. 本技能將上述原則應用於整份交辦工作，並以待定清單及假設標明呈現。
