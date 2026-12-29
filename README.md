@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.png" alt="AI為什麼 Agent Skills：剪紙風格橫幅" width="100%"></p>
+<p align="center"><img src="assets/banner.png" alt="AI為什麼 Agent Skills — research-based methods for AI agents, tested in a blind evaluation" width="100%"></p>
 
 <h1 align="center">AI為什麼 Agent Skills</h1>
 
