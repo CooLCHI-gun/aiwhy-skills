@@ -23,7 +23,7 @@ AI為什麼 researches how AI works and distils published research, together wit
 <!-- BEGIN GENERATED: featured-en -->
 ### Featured episode · Anti-Sycophancy
 
-<p align="center"><a href="https://www.youtube.com/@AIWhychannel"><img src="assets/featured-episode.jpg" alt="Episode thumbnail" width="560"></a></p>
+<p align="center"><a href="https://www.youtube.com/@AIWhychannel"><img src="assets/featured-episode-en.jpg" alt="Episode thumbnail" width="560"></a></p>
 
 This featured episode extends the video of the same name. Ask an AI "am I wrong?" and it tends to agree first, without offering an opposing view, which reduces the chance to encounter counterevidence before deciding. This episode's skill requires the strongest counterargument before any verdict, and states what evidence would change the conclusion. Watch the episode for the mechanism; install the skill to apply the method in everyday use.
 

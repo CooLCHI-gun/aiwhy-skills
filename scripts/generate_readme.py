@@ -76,7 +76,7 @@ def featured(lang):
     skill_link = f"[{'查看本集技能' if lang=='zh' else 'View this episode\'s skill'}](skills/{folder}/SKILL.md)"
     video_link = f"[{'觀看本集影片' if lang=='zh' else 'Watch this episode'}]({cfg['video_url']})"
     thumb = (f'<p align="center"><a href="{cfg["video_url"]}">'
-             f'<img src="{cfg["thumbnail"]}" alt="{copy["thumbnail_alt"]}" width="560"></a></p>\n\n'
+             f'<img src="{cfg.get("thumbnail_en", cfg["thumbnail"]) if lang=="en" else cfg["thumbnail"]}" alt="{copy["thumbnail_alt"]}" width="560"></a></p>\n\n'
              if cfg.get("thumbnail") else "")
     return f"### {copy['kicker']}\n\n{thumb}{copy['story']}\n\n{video_link} · {skill_link}"
 
