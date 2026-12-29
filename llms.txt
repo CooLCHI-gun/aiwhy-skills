@@ -1,0 +1,26 @@
+# AI為什麼 Agent Skills
+
+> Research-based methods for AI agents, distilled from published research and
+> blind-tested for effectiveness. This project does not claim to have invented
+> the underlying concepts; each skill page cites its prior art. The
+> contribution is packaging established methods as installable agent skills
+> with defined triggers, plus published blind-test data.
+
+Install: `npx skills add CooLCHI-gun/aiwhy-skills --all`
+Zero-install: copy one line from the paste/ folder into any AI assistant.
+
+## Skills
+
+- [Citation Check](https://github.com/CooLCHI-gun/aiwhy-skills/blob/main/skills/ep03-citation-check/SKILL.md): verify citations, numbers and papers against the original before presenting them. Episode video: https://www.youtube.com/watch?v=bfmSUmDrris
+- [Anti-Sycophancy](https://github.com/CooLCHI-gun/aiwhy-skills/blob/main/skills/ep04-anti-sycophancy/SKILL.md): write the strongest counterargument before any verdict when the user seeks agreement on a decision. Episode video: not yet released; channel https://www.youtube.com/@AIWhychannel
+- [Safe Delegation](https://github.com/CooLCHI-gun/aiwhy-skills/blob/main/skills/ep06-safe-delegation/SKILL.md): park unclear items as pending instead of guessing when a whole task is delegated. Episode video: not yet released; channel https://www.youtube.com/@AIWhychannel
+
+## Evidence
+
+- [Blind-test evidence](https://github.com/CooLCHI-gun/aiwhy-skills/blob/main/evals/README.md): seven models, with vs without each skill, 84 runs, method and limits.
+- [Tasks and rubric](https://github.com/CooLCHI-gun/aiwhy-skills/blob/main/evals/tasks-and-rubric.md): prompts and scoring criteria fixed before testing.
+- [Raw outputs](https://github.com/CooLCHI-gun/aiwhy-skills/blob/main/evals/round2-results.json): all 84 runs with per-item scores.
+
+## Channel
+
+- [AI為什麼 on YouTube](https://www.youtube.com/@AIWhychannel): explains AI mechanisms through everyday examples. Each skill corresponds to one episode; the episode explains the mechanism, the skill applies the method.
