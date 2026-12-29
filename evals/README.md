@@ -45,3 +45,12 @@ Gains come mainly from completeness and structure, not from preventing errors ou
 每種條件的樣本數為 n=2，任務由本項目自行設計，每項技能只有一項任務；評分由 LLM 按準則以盲評方式進行，包含主觀成分；Claude 及 GPT 只測試了輕量級別；評分準則亦較着重完整程度。因此，本頁不宣稱結果具有統計顯著性，只將其作為方向性證據。未能測量的事項，不會表述為已經測量。本測試未與簡單的一句提示（例如只要求模型保持懷疑）作對照，因此不宣稱完整技能勝過簡單的替代方案。
 
 Small n per cell, self-designed tasks, LLM grading against a rubric, lightweight Claude/GPT tiers only, rubric weighted toward completeness. No claim of statistical significance — directional evidence only. The test did not compare against a simple one-line prompt (for example, merely asking the model to be sceptical), so it does not claim the full skills outperform simpler alternatives.
+
+## 原始記錄 Raw records
+
+- [任務與評分準則 Tasks and rubric](tasks-and-rubric.md)：測試前訂定的任務提示與逐項準則。
+- [第二輪原始輸出與分數 Round-2 raw outputs and scores](round2-results.json)：84 次執行的模型、條件、逐項分數、評分備註及完整輸出（其中一次輸出的執行環境自我介紹一句已移除，並在原文位置標明）。
+- [EP04 修訂驗證 EP04 revision validation](ep04-revision-validation.md)：修訂前後對照方法與結果；原始記錄見 [ep04-revision-validation.json](ep04-revision-validation.json)。
+- [重現腳本 Reproduction runner](runner.py)：以任何 OpenAI 相容端點重跑同一設計，輸出先匿名編號，評分後才對照條件。
+
+Tasks and rubric fixed before the runs, all 84 raw outputs with per-item scores (one harness self-introduction sentence removed and marked in place), the 16-run EP04 revision validation, and a runner script to reproduce the design on any OpenAI-compatible endpoint.
