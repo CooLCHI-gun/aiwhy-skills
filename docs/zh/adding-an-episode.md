@@ -54,3 +54,4 @@
 - [ ] 本地 commit 後 push 至 GitHub。
 - [ ] GitHub Actions 驗證成功，才算完成；失敗須修正後重新驗證，不以已 push 代替已驗證。
 - [ ] 影片公開後，補上真實影片連結（featured、references、`llms.txt`），重新生成並再次驗證。
+- 精選縮圖中英分版：中文 README 用中文縮圖，英文 README 用英文縮圖（featured.json 的 thumbnail／thumbnail_en），兩版構圖一致只換大字。

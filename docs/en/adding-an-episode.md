@@ -54,3 +54,4 @@ An episode becomes a skill only if it passes three gates:
 - [ ] Commit locally, then push to GitHub.
 - [ ] Done only when GitHub Actions validation succeeds; on failure, fix and re-verify — pushed is not verified.
 - [ ] After the video is public, fill in the real video link (featured config, references, `llms.txt`), regenerate, and verify again.
+- Featured thumbnails are language-specific: Chinese README uses the Chinese thumbnail, English README the English one (featured.json thumbnail / thumbnail_en), same composition, headline only changes.
