@@ -68,6 +68,6 @@ Works with agents that read `SKILL.md`, including Claude Code, Codex, Cursor, Gi
 
 ## Docs
 
-[Getting started](docs/en/getting-started.md) · [Adding a skill](docs/en/adding-an-episode.md) · [Template guide](docs/en/skill-template.md) · [Changelog](CHANGELOG.md)
+[Getting started](docs/en/getting-started.md) · [Changelog](CHANGELOG.md)
 
 Text is licensed under [CC BY 4.0](LICENSE) with attribution to AI為什麼. Papercut characters and channel artwork are not included.

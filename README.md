@@ -68,6 +68,6 @@ npx skills add CooLCHI-gun/aiwhy-skills --all
 
 ## 文件
 
-[開始使用](docs/zh/getting-started.md) · [新增技能](docs/zh/adding-an-episode.md) · [模板說明](docs/zh/skill-template.md) · [更新記錄](CHANGELOG.md)
+[開始使用](docs/zh/getting-started.md) · [更新記錄](CHANGELOG.md)
 
 文字內容以 [CC BY 4.0](LICENSE) 授權，請標明出處「AI為什麼」；剪紙角色與頻道美術不在授權範圍內。
