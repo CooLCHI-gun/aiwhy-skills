@@ -1,0 +1,73 @@
+<p align="center"><img src="assets/banner.png" alt="AI為什麼 Agent Skills: papercut banner" width="100%"></p>
+
+<h1 align="center">AI為什麼 Agent Skills</h1>
+
+<p align="center"><strong>This project turns research into how AI works into installable skills for AI agents.</strong><br>
+Methods are added as the research develops, for use in the situations each episode examines. One-line install, or copy one line and go.</p>
+
+<p align="center">
+  <a href="#install"><img src="assets/buttons/install-en.svg" alt="Install"></a>
+  <a href="evals/README.md"><img src="assets/buttons/eval-en.svg" alt="Blind test"></a>
+  <a href="https://www.youtube.com/@AIWhychannel"><img src="assets/buttons/youtube-en.svg" alt="Watch"></a>
+  <a href="README.md"><img src="assets/buttons/zh.svg" alt="繁體中文"></a>
+</p>
+
+<p align="center"><img src="assets/before-after-en.gif" alt="Chat animation: you ask 'I quit my job to go all-in on my side project. Am I wrong?' Without a skill the AI agrees at once; with Anti-Sycophancy it gives the strongest counterargument before its verdict" width="720"></p>
+
+<p align="center"><sub>Without a skill: agreement only, no counterevidence. With Anti-Sycophancy: counterargument before verdict. Text version in the <a href="evals/README.md">blind-test evidence</a>.</sub></p>
+
+## Why this exists
+
+AI為什麼 researches how AI works and turns verified methods into reusable skills, added over time as new mechanisms are studied. Provenance and update policy: [CHANGELOG](CHANGELOG.md).
+
+<!-- BEGIN GENERATED: featured-en -->
+### Featured episode · Anti-Sycophancy
+
+<p align="center"><a href="https://www.youtube.com/@AIWhychannel"><img src="assets/featured-episode.jpg" alt="Episode thumbnail" width="560"></a></p>
+
+This featured episode extends the video of the same name. Ask an AI "am I wrong?" and it tends to agree first, without offering an opposing view, which reduces the chance to encounter counterevidence before deciding. This episode's skill requires the strongest counterargument before any verdict, and states what evidence would change the conclusion. Watch the episode for the mechanism; install the skill to apply the method in everyday use.
+
+[Watch this episode](https://www.youtube.com/@AIWhychannel) · [View this episode's skill](skills/ep04-anti-sycophancy/SKILL.md)
+<!-- END GENERATED: featured-en -->
+
+## Skills
+
+<!-- BEGIN GENERATED: skills-table-en -->
+| Skill | Symptom | When it triggers |
+|---|---|---|
+| [Citation Check](skills/ep03-citation-check/SKILL.md) | Confident citations that may be fabricated | Reports, research, cited numbers |
+| [Anti-Sycophancy](skills/ep04-anti-sycophancy/SKILL.md) | Agreement that removes counterevidence | "Am I wrong?", major decisions |
+| [Safe Delegation](skills/ep06-safe-delegation/SKILL.md) | Finished work built on silent guesses | Delegating whole tasks |
+<!-- END GENERATED: skills-table-en -->
+
+## Install
+
+**Zero install**: copy the one line for the skill you want from [paste/](paste/) and give it to your agent.
+
+```bash
+npx skills add CooLCHI-gun/aiwhy-skills --all
+```
+
+Works with agents that read `SKILL.md`, including Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI and OpenCode.
+
+<details>
+<summary>Manual install, uninstall and boundaries</summary>
+
+- Manual: copy the skill folder into `~/.agents/skills/` (or `~/.claude/skills/` for Claude Code).
+- Uninstall: delete the skill folder; the paste version needs none.
+- No guarantee a source is true — only that the citation exists and matches the claim. No deciding for you, no manufactured disagreement.
+- No support: Issues/Discussions are closed; feel free to fork.
+
+</details>
+
+## Evidence
+
+<!-- BEGIN GENERATED: eval-link-en -->
+- [Blind-test evidence](evals/README.md): seven models, with vs without each skill, method and limits — exactly where the numbers come from.
+<!-- END GENERATED: eval-link-en -->
+
+## Docs
+
+[Getting started](docs/en/getting-started.md) · [Adding a skill](docs/en/adding-an-episode.md) · [Template guide](docs/en/skill-template.md) · [Changelog](CHANGELOG.md)
+
+Text is licensed under [CC BY 4.0](LICENSE) with attribution to AI為什麼. Papercut characters and channel artwork are not included.
