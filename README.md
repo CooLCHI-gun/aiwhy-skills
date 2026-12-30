@@ -40,6 +40,13 @@
 | [安全授權 Safe Delegation](skills/ep06-safe-delegation/SKILL.md) | 成品表面完整，但不清晰之處已被自行推測 | 交辦整份工作、整理資料 |
 <!-- END GENERATED: skills-table-zh -->
 
+## 守門 Hook
+
+技能教 AI 如何判斷；[守門 hook](hooks/README.md) 在 AI 執行終端指令之前檢查，
+攔截破壞性刪除、發布/推送與憑證讀取或外洩。確定性規則、fail-closed，
+兼容 Hermes 與 Claude Code。Hook 是減低風險的門閘，不是安全邊界，
+安裝前請先閱讀腳本與限制。測試證據見 [evals/hook-gate.md](evals/hook-gate.md)。
+
 ## 安裝
 
 **無須安裝**：複製 [paste/](paste/) 內對應技能的一句文字，貼上至 AI 助手即可使用。
@@ -65,6 +72,7 @@ npx skills add CooLCHI-gun/aiwhy-skills --all
 <!-- BEGIN GENERATED: eval-link-zh -->
 - [盲測證據](evals/README.md)：七個模型在有技能與沒有技能兩種條件下的對照結果，以及測試方法與限制。
 <!-- END GENERATED: eval-link-zh -->
+- [守門 hook 測試證據](evals/hook-gate.md)：115 項自設計案例的結果、限制與已知繞過。
 
 ## 文件
 

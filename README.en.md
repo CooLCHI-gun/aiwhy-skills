@@ -40,6 +40,15 @@ This featured episode extends the video of the same name. Ask an AI "am I wrong?
 | [Safe Delegation](skills/ep06-safe-delegation/SKILL.md) | Finished work built on silent guesses | Delegating whole tasks |
 <!-- END GENERATED: skills-table-en -->
 
+## Gate hook
+
+Skills teach an AI how to judge; the [gate hook](hooks/README.en.md) checks
+terminal commands before the AI runs them and blocks destructive deletion,
+publishing/pushing, and credential access or exfiltration. Deterministic
+rules, fail-closed, compatible with Hermes and Claude Code. It is a
+risk-reducing gate, not a security boundary; read the script and its limits
+before installing. Test evidence: [evals/hook-gate.md](evals/hook-gate.md).
+
 ## Install
 
 **Zero install**: copy the one line for the skill you want from [paste/](paste/) and give it to your agent.
@@ -65,6 +74,7 @@ Works with agents that read `SKILL.md`, including Claude Code, Codex, Cursor, Gi
 <!-- BEGIN GENERATED: eval-link-en -->
 - [Blind-test evidence](evals/README.md): seven models, with vs without each skill, method and limits — exactly where the numbers come from.
 <!-- END GENERATED: eval-link-en -->
+- [Gate hook test evidence](evals/hook-gate.md): results, limits and known bypasses on 115 self-designed cases.
 
 ## Docs
 

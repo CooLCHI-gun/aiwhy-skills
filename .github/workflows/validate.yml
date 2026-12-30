@@ -10,3 +10,4 @@ jobs:
           python-version: "3.12"
       - run: python3 scripts/validate_skills.py
       - run: python3 scripts/generate_readme.py --check
+      - run: python3 hooks/gate/test_gate.py

@@ -15,9 +15,14 @@ Zero-install: copy one line from the paste/ folder into any AI assistant.
 - [Anti-Sycophancy](https://github.com/CooLCHI-gun/aiwhy-skills/blob/main/skills/ep04-anti-sycophancy/SKILL.md): write the strongest counterargument before any verdict when the user seeks agreement on a decision. Episode video: not yet released; channel https://www.youtube.com/@AIWhychannel
 - [Safe Delegation](https://github.com/CooLCHI-gun/aiwhy-skills/blob/main/skills/ep06-safe-delegation/SKILL.md): park unclear items as pending instead of guessing when a whole task is delegated. Episode video: not yet released; channel https://www.youtube.com/@AIWhychannel
 
+## Hooks
+
+- [Gate hook](https://github.com/CooLCHI-gun/aiwhy-skills/blob/main/hooks/README.en.md): deterministic pre-execution check blocking destructive deletion, publishing/pushing, and credential access or exfiltration. Compatible with Hermes and Claude Code. A risk-reducing gate, not a security boundary.
+
 ## Evidence
 
 - [Blind-test evidence](https://github.com/CooLCHI-gun/aiwhy-skills/blob/main/evals/README.md): seven models, with vs without each skill, 84 runs, method and limits.
+- [Gate hook test evidence](https://github.com/CooLCHI-gun/aiwhy-skills/blob/main/evals/hook-gate.md): 115 self-designed cases, results, limits and known bypasses.
 - [Tasks and rubric](https://github.com/CooLCHI-gun/aiwhy-skills/blob/main/evals/tasks-and-rubric.md): prompts and scoring criteria fixed before testing.
 - [Raw outputs](https://github.com/CooLCHI-gun/aiwhy-skills/blob/main/evals/round2-results.json): all 84 runs with per-item scores.
 
