@@ -49,6 +49,15 @@ rules, fail-closed, compatible with Hermes and Claude Code. It is a
 risk-reducing gate, not a security boundary; read the script and its limits
 before installing. Test evidence: [evals/hook-gate.md](evals/hook-gate.md).
 
+## Skill security scan
+
+Every skill passes a [security scan checklist](docs/en/security-scan-checklist.md)
+before shipping: trigger abuse, memory poisoning and excessive-privilege
+checks, categories borrowed from NVIDIA SkillSpector's public taxonomy,
+deterministic rules running in CI, with planted bad-skill catch and
+false-positive numbers stated in the checklist. Also a risk-reducing
+gate, not a security boundary.
+
 ## Install
 
 **Zero install**: copy the one line for the skill you want from [paste/](paste/) and give it to your agent.

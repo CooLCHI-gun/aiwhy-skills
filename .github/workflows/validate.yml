@@ -11,3 +11,5 @@ jobs:
       - run: python3 scripts/validate_skills.py
       - run: python3 scripts/generate_readme.py --check
       - run: python3 hooks/gate/test_gate.py
+      - run: python3 scripts/test_scan_skill_security.py
+      - run: python3 scripts/scan_skill_security.py

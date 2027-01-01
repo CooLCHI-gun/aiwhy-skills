@@ -47,6 +47,13 @@
 兼容 Hermes 與 Claude Code。Hook 是減低風險的門閘，不是安全邊界，
 安裝前請先閱讀腳本與限制。測試證據見 [evals/hook-gate.md](evals/hook-gate.md)。
 
+## 技能安全掃描
+
+每個技能出街前都經過[安全掃描清單](docs/zh/security-scan-checklist.md)：
+觸發濫用、記憶投毒、過度權限三類檢查，分類借用 NVIDIA SkillSpector
+的公開分類，確定性規則在 CI 自動運行，植入壞技能的攔截與誤報數字
+寫在清單內。同樣是減低風險的門閘，不是安全邊界。
+
 ## 安裝
 
 **無須安裝**：複製 [paste/](paste/) 內對應技能的一句文字，貼上至 AI 助手即可使用。
