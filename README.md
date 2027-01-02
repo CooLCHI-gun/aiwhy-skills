@@ -37,6 +37,7 @@
 |---|---|---|
 | [查引用 Citation Check](skills/ep03-citation-check/SKILL.md) | 引用看似可信，但數字與原文不符 | 寫報告、查資料、引用數字 |
 | [防討好 Anti-Sycophancy](skills/ep04-anti-sycophancy/SKILL.md) | AI 經常表示同意，未有提供相反意見 | 問「我有沒有錯」、重大決定 |
+| [被說中檢查 Mirrored Advice Check](skills/ep05-mirrored-advice-check/SKILL.md) | AI 建議逐項說中處境，似能預測未來 | 運程解讀、按預測作重大決定 |
 | [安全授權 Safe Delegation](skills/ep06-safe-delegation/SKILL.md) | 成品表面完整，但不清晰之處已被自行推測 | 交辦整份工作、整理資料 |
 <!-- END GENERATED: skills-table-zh -->
 

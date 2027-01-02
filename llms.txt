@@ -13,6 +13,7 @@ Zero-install: copy one line from the paste/ folder into any AI assistant.
 
 - [Citation Check](https://github.com/CooLCHI-gun/aiwhy-skills/blob/main/skills/ep03-citation-check/SKILL.md): verify citations, numbers and papers against the original before presenting them. Episode video: https://www.youtube.com/watch?v=bfmSUmDrris
 - [Anti-Sycophancy](https://github.com/CooLCHI-gun/aiwhy-skills/blob/main/skills/ep04-anti-sycophancy/SKILL.md): write the strongest counterargument before any verdict when the user seeks agreement on a decision. Episode video: https://www.youtube.com/watch?v=f_mFXdSdqbM
+- [Mirrored Advice Check](https://github.com/CooLCHI-gun/aiwhy-skills/blob/main/skills/ep05-mirrored-advice-check/SKILL.md): split user-supplied facts, inferences and unsupported predictions when AI advice feels uncannily personal. Episode video: not yet released; channel https://www.youtube.com/@AIWhychannel
 - [Safe Delegation](https://github.com/CooLCHI-gun/aiwhy-skills/blob/main/skills/ep06-safe-delegation/SKILL.md): park unclear items as pending instead of guessing when a whole task is delegated. Episode video: not yet released; channel https://www.youtube.com/@AIWhychannel
 
 ## Hooks

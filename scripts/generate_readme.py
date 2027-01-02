@@ -24,6 +24,10 @@ DISPLAY = {
         "zh": ("防討好 Anti-Sycophancy", "AI 經常表示同意，未有提供相反意見", "問「我有沒有錯」、重大決定"),
         "en": ("Anti-Sycophancy", "Agreement that removes counterevidence", '"Am I wrong?", major decisions'),
     },
+    "ep05-mirrored-advice-check": {
+        "zh": ("被說中檢查 Mirrored Advice Check", "AI 建議逐項說中處境，似能預測未來", "運程解讀、按預測作重大決定"),
+        "en": ("Mirrored Advice Check", "Advice that feels uncannily personal", "Fortune readings, prediction-based decisions"),
+    },
     "ep06-safe-delegation": {
         "zh": ("安全授權 Safe Delegation", "成品表面完整，但不清晰之處已被自行推測", "交辦整份工作、整理資料"),
         "en": ("Safe Delegation", "Finished work built on silent guesses", "Delegating whole tasks"),

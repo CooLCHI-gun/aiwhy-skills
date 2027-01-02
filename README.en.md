@@ -37,6 +37,7 @@ This featured episode extends the video of the same name. Ask an AI "am I wrong?
 |---|---|---|
 | [Citation Check](skills/ep03-citation-check/SKILL.md) | Confident citations that may be fabricated | Reports, research, cited numbers |
 | [Anti-Sycophancy](skills/ep04-anti-sycophancy/SKILL.md) | Agreement that removes counterevidence | "Am I wrong?", major decisions |
+| [Mirrored Advice Check](skills/ep05-mirrored-advice-check/SKILL.md) | Advice that feels uncannily personal | Fortune readings, prediction-based decisions |
 | [Safe Delegation](skills/ep06-safe-delegation/SKILL.md) | Finished work built on silent guesses | Delegating whole tasks |
 <!-- END GENERATED: skills-table-en -->
 
